@@ -1,11 +1,45 @@
+<!DOCTYPE html>
 <html>
 <head>
     <title>RPG</title>
-    <script src=https://code.jquery.com/jquery-3.6.0.min.js></script>
-    <link href="/css/my.css" rel="stylesheet">
+    <!--    <script src=https://code.jquery.com/jquery-3.6.0.min.js></script>-->
+<!--    <link href="/css/my.css" rel="stylesheet">-->
+    <link th:href="@{/css/my.css}" rel="stylesheet">
 </head>
 <body>
-<h1>RPG admin panel</h1>
+<h1 class="test">RPG admin panel</h1>
 
+<div>
+    <table class="table-users">
+        <caption class="table-users-header">User List</caption>
+        <div class="table-users-select">
+            <span>Count per page :</span>
+            <select class="table-users-select-counter"></select>
+        </div>
+        <thead class="table-users-table-head">
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Title</th>
+            <th>Race</th>
+            <th>Profession</th>
+            <th>Birthday</th>
+            <th>Banned</th>
+            <th>Level</th>
+            <th></th>
+            <th></th>
+        </tr>
+        </thead>
+        <tbody class="table-users-table-body">
+
+        </tbody>
+    </table>
+</div>
+<footer class="footer">
+    <span>Pages :</span> <span class="footer-counter"></span>
+</footer>
+
+
+<script type="module" src="script/main.js"> </script>
 </body>
 </html>
