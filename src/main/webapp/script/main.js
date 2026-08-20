@@ -1,11 +1,11 @@
 "use strict"
 
-import * as htmlBuilder from "./htmlBuilder.js";
+import * as htmlBuilder from "./renderWorkers/htmlBuilder.js";
 
 document.addEventListener("DOMContentLoaded", () => {
-    htmlBuilder.constructUserPerPageBlock();
-    htmlBuilder.fillTable();
-    htmlBuilder.fillFooter();
+    htmlBuilder.renderUserAmount();
+    htmlBuilder.renderTable ();
+    htmlBuilder.renderFooter();
     // loadPlayers(settings);
 });
 
