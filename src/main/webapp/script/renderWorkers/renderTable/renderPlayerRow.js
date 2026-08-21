@@ -1,5 +1,5 @@
-import * as playersApi from "../../api.js";
-import {renderFooter} from "../renderFooter.js";
+import * as playersApi from "../../resourses/api.js";
+import {renderPageLine} from "../renderPageLine.js";
 import {renderTable} from "./renderTable.js";
 import {renderEditRow} from "./renderEditRow.js";
 import {btnCreator} from "../btnCreator.js";
@@ -15,7 +15,6 @@ export function renderPlayerRow(player) {
         cell.dataset.name = field;
         cell.innerText = output;
         row.append(cell);
-
     }
 
     let editBtn = btnCreator("edit")
@@ -23,12 +22,11 @@ export function renderPlayerRow(player) {
         editBtnHandler(row, player);
     })
 
-
     let deleteBtn = btnCreator("delete")
     deleteBtn.addEventListener("click", (i) => {
         deletePlayer(player.id);
         renderTable();
-        renderFooter();
+        renderPageLine();
     })
 
     let editBtnTd = tdDecorator(editBtn);

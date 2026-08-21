@@ -1,13 +1,11 @@
-"use strict"
-
-import * as playersApi from "../api.js";
-import settings from "../settings.js";
+import * as playersApi from "../resourses/api.js";
+import settings from "../resourses/settings.js";
 import {renderTable} from "./renderTable/renderTable.js";
 
 let pageButtons = [];
 
-export async function renderFooter() {
-    let block = document.querySelector(".footer-counter");
+export async function renderPageLine() {
+    let block = document.querySelector(".page-line-counter");
     block.innerHTML = "";
     let amountPlayers = await playersApi.getPlayersAmount();
     let amountPages = amountPlayers / settings.userPerPage;

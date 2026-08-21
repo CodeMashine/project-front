@@ -10,5 +10,4 @@ export function renderInputBlock(cell,player){
     input.addEventListener("blur" , (e)=>{
         player[field] = e.target.value ;
     })
-
 }

@@ -1,7 +1,5 @@
-"use strict"
-
-import * as playersApi from "../../api.js";
-import settings from "../../settings.js";
+import * as playersApi from "../../resourses/api.js";
+import settings from "../../resourses/settings.js";
 import {renderPlayerRow} from "./renderPlayerRow.js";
 
 export async function renderTable() {

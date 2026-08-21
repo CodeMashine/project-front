@@ -1,9 +1,8 @@
-import * as playersApi from "../../api.js";
+import * as playersApi from "../../resourses/api.js";
 import {renderSelectBlock} from "./renderSelectBlock.js";
 import {renderInputBlock} from "./renderInputBlock.js";
 import {btnCreator} from "../btnCreator.js";
 import {renderPlayerRow} from "./renderPlayerRow.js";
-import {renderTable} from "./renderTable.js";
 
 export function renderEditRow(row,player) {
     for (let cell of row.children) {
@@ -29,9 +28,7 @@ export function renderEditRow(row,player) {
     }
 }
 
-
 async function saveBtnHandler(player, row){
-    console.log(player);
     let result = await playersApi.updatePlayer(player);
     if(result){
         row.replaceWith(renderPlayerRow(player));

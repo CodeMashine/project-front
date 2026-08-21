@@ -1,4 +1,4 @@
-import {playerInfo} from "../../playerInfo.js";
+import {playerInfo} from "../../resourses/playerInfo.js";
 
 export function renderSelectBlock(cell,player) {
     let field = cell.dataset.name;
@@ -19,7 +19,6 @@ export function renderSelectBlock(cell,player) {
     cell.append(selectBlock);
 
     selectBlock.addEventListener("change",(e)=>{
-        console.log(e.target.value);
         player[field] = e.target.value;
     })
 }

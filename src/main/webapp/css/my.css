@@ -8,7 +8,7 @@
     width: 100%;
 }
 
-.table-users-header{
+.table-users-header {
     font-size: xxx-large;
 }
 
@@ -19,17 +19,25 @@
     text-align: center;
 }
 
-.footer{
-    margin-top:10px;
+.page-line {
+    margin-top: 10px;
     margin-right: auto;
     margin-left: auto;
 }
 
-.footer-counter button{
-    margin-left:3px;
-    margin-right:3px;
+.page-line-counter button {
+    margin-left: 3px;
+    margin-right: 3px;
 }
 
-.btn-chosen{
+.btn-chosen {
     background-color: aquamarine;
+}
+
+.create-user-block {
+    margin-top: 15px;
+}
+
+.create-user-block div{
+    margin-top: 10px;
 }
