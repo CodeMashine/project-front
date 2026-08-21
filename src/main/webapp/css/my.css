@@ -1,0 +1,43 @@
+.test {
+    background-color: aqua;
+}
+
+.table-users {
+    border: 2px solid black;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table-users-header {
+    font-size: xxx-large;
+}
+
+.table-users th,
+.table-users td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.page-line {
+    margin-top: 10px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.page-line-counter button {
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.btn-chosen {
+    background-color: aquamarine;
+}
+
+.create-user-block {
+    margin-top: 15px;
+}
+
+.create-user-block div{
+    margin-top: 10px;
+}
